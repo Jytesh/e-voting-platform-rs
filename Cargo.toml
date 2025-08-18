@@ -1,0 +1,25 @@
+[package]
+name = "vote-crypto"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+# pqc
+pqcrypto-dilithium = "0.5.0"
+
+# utils
+serde = {version = "1.0.219", features = ["derive"]}
+zeroize = "1.8.1"
+bincode = "2.0.1"
+rand = "0.8.5"
+clap = { version = "4.5.45", features = ["derive"] }
+pqc_kyber = { version = "0.7.1", features = ["std"] }
+base64 = "0.22.1"
+chrono = "0.4.41"
+pqcrypto-traits = "0.3.5"
+serde_json = "1.0.142"
+aes-gcm = "0.10.3"
+
+[profile.dev]
+panic="abort"
