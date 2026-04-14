@@ -12,7 +12,7 @@ pqcrypto-dilithium = "0.5.0"
 serde = {version = "1.0.219", features = ["derive"]}
 zeroize = "1.8.1"
 bincode = "2.0.1"
-rand = "0.8.5"
+rand = "0.9.3"
 clap = { version = "4.5.45", features = ["derive"] }
 pqc_kyber = { version = "0.7.1", features = ["std"] }
 base64 = "0.22.1"
